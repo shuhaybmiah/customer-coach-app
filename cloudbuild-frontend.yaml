@@ -1,0 +1,42 @@
+steps:
+  # Build frontend image with backend URL
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-t', 'gcr.io/$PROJECT_ID/customer-coach-frontend:$BUILD_ID',
+           '--build-arg', 'REACT_APP_API_BASE_URL=https://customer-coach-backend-541968027892.us-central1.run.app/api/v1',
+           './frontend']
+
+  # Push frontend image
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['push', 'gcr.io/$PROJECT_ID/customer-coach-frontend:$BUILD_ID']
+
+  # Deploy frontend to Cloud Run with explicit public access
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: 'gcloud'
+    args:
+      - 'run'
+      - 'deploy'
+      - 'customer-coach-frontend'
+      - '--image=gcr.io/$PROJECT_ID/customer-coach-frontend:$BUILD_ID'
+      - '--region=us-central1'
+      - '--platform=managed'
+      - '--allow-unauthenticated'
+      - '--port=80'
+      - '--memory=512Mi'
+      - '--cpu=1'
+      - '--max-instances=5'
+      - '--set-env-vars=REACT_APP_API_BASE_URL=https://customer-coach-backend-541968027892.us-central1.run.app/api/v1'
+
+  # Explicitly set IAM policy for public access
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: 'gcloud'
+    args:
+      - 'run'
+      - 'services'
+      - 'add-iam-policy-binding'
+      - 'customer-coach-frontend'
+      - '--region=us-central1'
+      - '--member=allUsers'
+      - '--role=roles/run.invoker'
+
+images:
+  - 'gcr.io/$PROJECT_ID/customer-coach-frontend:$BUILD_ID'

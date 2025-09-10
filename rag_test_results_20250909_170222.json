@@ -1,0 +1,229 @@
+{
+  "total_questions": 20,
+  "rag_performed_count": 0,
+  "documents_retrieved_count": 0,
+  "successful_responses": 0,
+  "failed_responses": 20,
+  "detailed_results": [
+    {
+      "question_number": 1,
+      "question": "What are the main factors affecting customer satisfaction in telecommunications?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': 'I apologize,...ic.dev/2.11/v/missing'}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 2,
+      "question": "How do different customer segments behave in terms of service usage?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 3,
+      "question": "What are the key risks for customer retention in our industry?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 4,
+      "question": "What pricing strategies have proven most effective?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 5,
+      "question": "How can we improve customer service delivery?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 6,
+      "question": "What demographic trends are affecting our customer base?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 7,
+      "question": "What are the most common customer complaints we receive?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 8,
+      "question": "How do we compare to our main competitors?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': 'I apologize,...ic.dev/2.11/v/missing'}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 9,
+      "question": "What drives customer loyalty in telecommunications?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': 'I apologize,...ic.dev/2.11/v/missing'}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 10,
+      "question": "What service improvements do customers want most?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 11,
+      "question": "What opportunities exist for customer experience enhancement?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 12,
+      "question": "How should we segment our customers for better targeting?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 13,
+      "question": "What are the emerging trends in customer expectations?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 14,
+      "question": "How can we reduce customer churn rates?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 15,
+      "question": "What new services should we consider offering?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 16,
+      "question": "What does the customer survey data tell us about satisfaction levels?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': 'I apologize,...ic.dev/2.11/v/missing'}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 17,
+      "question": "How do NPS scores vary across different customer segments?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 18,
+      "question": "What patterns exist in customer feedback data?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 19,
+      "question": "What insights can we derive from customer usage patterns?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': 'I apologize,...ic.dev/2.11/v/missing'}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    },
+    {
+      "question_number": 20,
+      "question": "How do customer preferences differ by region or demographic?",
+      "rag_performed": false,
+      "documents_retrieved": 0,
+      "source_files": [],
+      "response_length": 0,
+      "processing_time": 0,
+      "success": false,
+      "error": "1 validation error for ChatResponse\nresponse\n  Field required [type=missing, input_value={'message': \"I apologize,...ic.dev/2.11/v/missing\"}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing"
+    }
+  ]
+}

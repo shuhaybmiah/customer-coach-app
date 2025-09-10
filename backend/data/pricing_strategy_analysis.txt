@@ -1,0 +1,31 @@
+Pricing Strategy Impact Analysis
+
+5% Price Increase on Entry-Level Mobile Plans:
+- Overall churn impact: 8-15% customer loss expected
+- Tech-Savvy Innovators: 3-6% churn (low price sensitivity)
+- Mainstream Consumers: 6-10% churn (moderate sensitivity)
+- Tech-hesitant Traditionalists: 10-15% churn (high sensitivity)
+
+Mitigation Strategies:
+- Graduated implementation over 3-6 months
+- Bundle increases with new features or services
+- Targeted retention campaigns for at-risk segments
+- Grandfathering existing customers for 6 months
+
+Revenue Impact:
+- Gross revenue increase: +4.25% (5% × 85% retention)
+- Net revenue after retention costs: +2-3%
+- Customer lifetime value impact: -8-12% decrease
+
+Family Bundle Pricing Strategy:
+- Cost savings vs individual plans: 15-30%
+- Customer satisfaction increase: 18-25%
+- Adoption rates by segment:
+  * Tech-Savvy: 65-75% adoption
+  * Mainstream: 45-55% adoption
+  * Traditional: 25-35% adoption
+
+Loyalty Rewards Program Impact:
+- Tech-Savvy Innovators: High engagement with digital rewards, gamification
+- Mainstream Consumers: Prefer cashback, bill credits, practical benefits
+- Tech-hesitant Traditionalists: Value simple point systems, direct discounts
