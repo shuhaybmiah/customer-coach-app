@@ -4,6 +4,7 @@ from app.api.chat import router as chat_router  # Fixed import path
 from app.core.config import settings  # Fixed import path
 import logging
 import uvicorn
+import os
 
 # Configure logging
 logging.basicConfig(level=logging.INFO)
@@ -16,15 +17,19 @@ app = FastAPI(
     version="1.0.0"
 )
 
-# Configure CORS to allow frontend access, including GitHub Pages
+# Determine allowed origins based on environment
+FRONTEND_URL = os.environ.get("FRONTEND_URL", "http://localhost:3000")
+allowed_origins = [
+    "http://localhost:3000",
+    "http://127.0.0.1:3000",
+    FRONTEND_URL,
+    "*"  # During development/testing - remove in strict production
+]
+
+# Configure CORS to allow frontend access
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:3000",
-        "http://127.0.0.1:3000",
-        "https://shuhaybmiah.github.io",
-        "*"
-    ],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

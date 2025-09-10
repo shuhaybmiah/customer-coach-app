@@ -4,15 +4,11 @@ A RAG-powered Customer Coach for telecommunications insights with a React fronte
 
 ## Deployment Information
 
-This application is deployed in two parts:
+This application is deployed as a unified solution on Render.com:
 
-### Frontend
-- Deployed on GitHub Pages: https://shuhaybmiah.github.io/customer-coach-app
-- Automatically deploys from the main branch using GitHub Actions
-
-### Backend
-- Deployed on Render.com: https://customer-coach-api.onrender.com
-- Automatically deploys from the main branch
+- **Application URL**: https://customer-coach-app.onrender.com
+- Both frontend and backend are automatically deployed from the main branch
+- No authentication required to access the application
 
 ## Local Development
 
@@ -32,8 +28,12 @@ npm start
 
 ## Deployment Instructions
 
-### Frontend Deployment
-The frontend is automatically deployed to GitHub Pages when changes are pushed to the main branch, thanks to the GitHub Actions workflow in `.github/workflows/deploy.yml`.
+The entire application (frontend and backend) is deployed to Render.com using the configuration in `render.yaml` at the project root.
 
-### Backend Deployment
-The backend is deployed to Render.com. Connect your GitHub repository to Render.com and it will automatically deploy using the configuration in `backend/render.yaml`.
+To deploy your own copy:
+1. Fork this repository to your GitHub account
+2. Sign up for a free account at [Render.com](https://render.com)
+3. Connect your GitHub account to Render
+4. Create a new "Blueprint" instance and select your forked repository
+5. Render will automatically detect the `render.yaml` file and set up both services
+6. Once deployed, you'll have a single URL for the frontend that automatically connects to the backend

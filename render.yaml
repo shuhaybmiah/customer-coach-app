@@ -1,0 +1,31 @@
+services:
+  # Backend API service
+  - type: web
+    name: customer-coach-api
+    env: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: PYTHONUNBUFFERED
+        value: true
+    healthCheckPath: /health
+    autoDeploy: true
+
+  # Frontend static site
+  - type: web
+    name: customer-coach-app
+    env: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: build
+    autoDeploy: true
+    envVars:
+      - key: REACT_APP_API_BASE_URL
+        fromService:
+          name: customer-coach-api
+          type: web
+          property: url
+        postfix: /api/v1
