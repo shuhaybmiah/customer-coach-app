@@ -24,8 +24,4 @@ services:
     autoDeploy: true
     envVars:
       - key: REACT_APP_API_BASE_URL
-        fromService:
-          name: customer-coach-api
-          type: web
-          property: url
-        postfix: /api/v1
+        value: https://customer-coach-api.onrender.com/api/v1
