@@ -1,7 +1,7 @@
-// Use a mock API for GitHub Pages or a real backend if deployed elsewhere
+// Use deployed backend API when on GitHub Pages, local otherwise
 const API_BASE_URL = process.env.REACT_APP_API_BASE_URL ||
   (window.location.hostname === 'shuhaybmiah.github.io' ?
-   'https://mock-api-url-or-serverless-function.com/api/v1' :
+   'https://customer-coach-api.onrender.com/api/v1' :
    'http://localhost:8000/api/v1');
 
 export interface ChatMessage {
